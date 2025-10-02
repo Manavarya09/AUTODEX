@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Carmon",
+    "slug": "carmon-expo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "carmon",
+    "newArchEnabled": true,
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.carmon.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to capture and identify cars.",
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to find nearby car hotspots."
+      }
+    },
+    "android": {
+      "package": "com.carmon.app",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Carmon to access your camera to capture cars."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Carmon to use your location to find nearby car hotspots."
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
